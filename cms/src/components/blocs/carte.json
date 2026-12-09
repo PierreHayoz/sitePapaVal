@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_blocs_carte",
+  "info": {
+    "displayName": "Carte",
+    "icon": "picture"
+  },
+  "options": {},
+  "attributes": {
+    "titre": {
+      "type": "string",
+      "required": true
+    },
+    "texte": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

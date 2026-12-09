@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_blocs_liste_illustree",
+  "info": {
+    "displayName": "Photo et liste",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "lignes": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_sections_colonnes",
+  "info": {
+    "displayName": "Colonnes de texte",
+    "icon": "layout"
+  },
+  "options": {},
+  "attributes": {
+    "titre": {
+      "type": "string",
+      "required": true
+    },
+    "nom_dans_le_menu": {
+      "type": "string"
+    },
+    "colonnes": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocs.texte-titre"
+    },
+    "fond_bleu": {
+      "type": "boolean",
+      "default": false
+    },
+    "photo_bandeau": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

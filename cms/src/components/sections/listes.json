@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_sections_listes",
+  "info": {
+    "displayName": "Photos et listes",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "titre": {
+      "type": "string",
+      "required": true
+    },
+    "nom_dans_le_menu": {
+      "type": "string"
+    },
+    "groupes": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocs.liste-illustree"
+    },
+    "fond_bleu": {
+      "type": "boolean",
+      "default": false
+    },
+    "photo_bandeau": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

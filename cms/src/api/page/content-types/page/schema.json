@@ -1,0 +1,42 @@
+{
+  "kind": "singleType",
+  "collectionName": "pages",
+  "info": {
+    "singularName": "page",
+    "pluralName": "pages",
+    "displayName": "1. Page du site"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "titre": {
+      "type": "string",
+      "required": true
+    },
+    "sous_titre": {
+      "type": "string"
+    },
+    "texte": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "sections": {
+      "type": "dynamiczone",
+      "components": [
+        "sections.cartes",
+        "sections.colonnes",
+        "sections.listes",
+        "sections.portrait",
+        "sections.texte-et-encadre",
+        "sections.contact"
+      ]
+    }
+  }
+}

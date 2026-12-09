@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_sections_cartes",
+  "info": {
+    "displayName": "Cartes qui défilent",
+    "icon": "dashboard"
+  },
+  "options": {},
+  "attributes": {
+    "titre": {
+      "type": "string",
+      "required": true
+    },
+    "nom_dans_le_menu": {
+      "type": "string"
+    },
+    "cartes": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocs.carte"
+    },
+    "fond_bleu": {
+      "type": "boolean",
+      "default": false
+    },
+    "photo_bandeau": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

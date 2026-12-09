@@ -1,0 +1,37 @@
+{
+  "kind": "singleType",
+  "collectionName": "reglages",
+  "info": {
+    "singularName": "reglage",
+    "pluralName": "reglages",
+    "displayName": "2. Réglages"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "telephone": {
+      "type": "string"
+    },
+    "titre_google": {
+      "type": "string",
+      "required": true
+    },
+    "description_google": {
+      "type": "text"
+    },
+    "pied_de_page_texte": {
+      "type": "text"
+    },
+    "pied_de_page_signature": {
+      "type": "text"
+    },
+    "code_qr": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

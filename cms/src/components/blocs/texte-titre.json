@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_blocs_texte_titre",
+  "info": {
+    "displayName": "Titre et texte",
+    "icon": "feather"
+  },
+  "options": {},
+  "attributes": {
+    "titre": {
+      "type": "string",
+      "required": true
+    },
+    "texte": {
+      "type": "blocks"
+    }
+  }
+}
